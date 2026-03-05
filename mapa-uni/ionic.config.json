@@ -1,0 +1,7 @@
+{
+  "name": "mapa-uni",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
